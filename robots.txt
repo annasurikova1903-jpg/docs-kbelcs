@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://archive-pm0q14.gopay303suv.lat/sitemap.xml
